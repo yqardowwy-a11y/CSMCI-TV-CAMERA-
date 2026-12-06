@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <!-- Logo CSMCI TV + Badge EN DIRECT en haut à droite -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="18dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvLiveBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_badge_live"
+            android:paddingLeft="10dp"
+            android:paddingTop="4dp"
+            android:paddingRight="10dp"
+            android:paddingBottom="4dp"
+            android:text="EN DIRECT"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/ivChannelLogo"
+            android:layout_width="74dp"
+            android:layout_height="74dp"
+            android:contentDescription="Logo CSMCI TV"
+            android:src="@drawable/csmcitv" />
+    </LinearLayout>
+
+    <!-- Bande défilante en bas -->
+    <TextView
+        android:id="@+id/tvTicker"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_alignParentBottom="true"
+        android:background="#DC2626"
+        android:ellipsize="marquee"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:gravity="center_vertical"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:text="   BIENVENUE SUR CSMCI TV — SUIVEZ NOS PROGRAMMES EN DIRECT ET EN ULTRA HD 4K   "
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Bande Intervenant (apparaît toutes les 3 minutes) -->
+    <LinearLayout
+        android:id="@+id/layoutIntervenant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/tvTicker"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="14dp"
+        android:background="#CC0F172A"
+        android:orientation="vertical"
+        android:paddingLeft="18dp"
+        android:paddingTop="10dp"
+        android:paddingRight="18dp"
+        android:paddingBottom="10dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvIntervenantName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="INTERVENANT"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvIntervenantRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CSMCI TV — Invité spécial"
+            android:textColor="#FACC15"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</RelativeLayout>
